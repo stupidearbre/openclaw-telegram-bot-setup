@@ -1,0 +1,10 @@
+{
+  "ownerId": "stupidearbre",
+  "slug": "telegram-bot-setup",
+  "version": "1.0.0",
+  "publishedAt": null,
+  "description": "Telegram Bot configuration guide - supports single bot, multi-bot, and group messages",
+  "keywords": ["telegram", "bot", "setup", "configuration", "guide"],
+  "author": "yaer",
+  "license": "MIT"
+}

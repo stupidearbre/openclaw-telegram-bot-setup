@@ -1,0 +1,23 @@
+{
+  "name": "telegram-bot-setup-skill",
+  "version": "1.0.0",
+  "description": "Telegram Bot configuration guide for OpenClaw - supports single bot, multi-bot, and group messages",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "echo 'Documentation skill - no tests'"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "telegram",
+    "bot",
+    "configuration",
+    "setup"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:stupidearbre/openclaw-skills.git"
+  },
+  "author": "yaer",
+  "license": "MIT"
+}
