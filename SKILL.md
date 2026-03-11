@@ -1,3 +1,15 @@
+---
+name: Telegram Bot Setup
+description: Telegram Bot configuration guide - supports single bot, multi-bot, and group messages with Topics
+read_when:
+  - Setting up Telegram bot for OpenClaw
+  - Configuring multi-bot accounts
+  - Enabling group message support
+  - Adding Topic-based message routing
+metadata: {"clawdbot":{"emoji":"📱","author":"yaer","version":"1.0.0"}}
+allowed-tools: Bash
+---
+
 # Telegram Bot 上线配置技能
 
 **技能 ID**: `telegram-bot-setup`  
