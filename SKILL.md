@@ -1,5 +1,5 @@
 ---
-name: Telegram Bot Setup
+name: telegram-bot-setup
 description: Telegram Bot configuration guide - supports single bot, multi-bot, and group messages with Topics
 read_when:
   - Setting up Telegram bot for OpenClaw
